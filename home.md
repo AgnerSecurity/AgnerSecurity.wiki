@@ -1,3 +1,5 @@
+![](https://i.imgur.com/RlxWJpo.png)
+
 # REQUISITOS MÍNIMOS:
 * Sistema operacional Centos 7 Minimal 
 
