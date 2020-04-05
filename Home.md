@@ -1,8 +1,43 @@
-REQUISITOS MINÍMOS
-Sistema operacional Centos 7 Minimal 4 gb de ram 80 gb de HD 8 núcleos de CPU conexão a internet (pode ser usado com ip privado nateado, nesse caso a função de honeypot não funciona corretamente, o certo é usar um ip público)
+# REQUISITOS MÍNIMOS:
+* Sistema operacional Centos 7 Minimal 
 
-INSTALAÇÃO
-`yum -y update yum -y install net-tools yum -y install nmap yum -y groupinstall development yum -y install https://centos7.iuscommunity.org/ius-release.rpm yum -y install python36u yum -y install python-pip yum -y install git httpd yum -y install php php-mysql yum -y install unzip yum -y install epel-release yum -y install wget yum -y install vim yum -y install bind-utils`
+* 4 gb de ram 
+
+* 80 gb de HD 
+
+* 8 núcleos de CPU 
+
+* conexão a internet (pode ser usado com ip privado nateado, nesse caso a função de honeypot não funciona corretamente, o certo é usar um ip público)
+
+# INSTALAÇÃO:
+
+`yum -y update `
+
+`yum -y install net-tools `
+
+`yum -y install nmap `
+
+`yum -y groupinstall development `
+
+`yum -y install https://centos7.iuscommunity.org/ius-release.rpm `
+
+`yum -y install python36u `
+
+`yum -y install python-pip `
+
+`yum -y install git httpd `
+
+`yum -y install php php-mysql` 
+
+`yum -y install unzip `
+
+`yum -y install epel-release `
+
+`yum -y install wget `
+
+`yum -y install vim `
+
+`yum -y install bind-utils`
 
 Desabilite o firewall:
 
