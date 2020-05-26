@@ -45,9 +45,9 @@ Desabilite o firewall:
 
 `sudo setenforce 0`
 
-`systemctl stop firewall`
+`systemctl stop firewalld`
 
-`systemctl disable firewall`
+`systemctl disable firewalld`
 
 De um reboot no sistema:
 
