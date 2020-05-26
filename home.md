@@ -21,7 +21,7 @@
 
 `yum -y groupinstall development `
 
-`yum -y install https://centos7.iuscommunity.org/ius-release.rpm `
+`yum -y install https://dl.iuscommunity.org/pub/ius/stable/CentOS/7/x86_64/ius-release-2-1.el7.ius.noarch.rpm `
 
 `yum -y install python36u `
 
