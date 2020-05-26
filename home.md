@@ -213,7 +213,7 @@ Mude o local da empresa, coloque a cidade da empresa nesse arquivo:
 
 Mude o nome da empresa, coloque o nome da empresa nesse arquivo:
 
-`vim /var/www/html/nmap/nomempresa.txt`
+`vim /var/www/html/nmap/nomeempresa.txt`
 
 Mude o bloco a ser exibido e escaneado nesse arquivo, coloque o bloco ex: 192.168.0.1/24
 
