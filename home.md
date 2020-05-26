@@ -55,7 +55,8 @@ De um reboot no sistema:
 
 Agora, inicie o serviço Apache e ativá-lo na inicialização:
 
-`systemctl start httpd.service systemctl enable httpd.service`
+`systemctl start httpd.service` 
+`systemctl enable httpd.service`
 
 MYSQL:
 
