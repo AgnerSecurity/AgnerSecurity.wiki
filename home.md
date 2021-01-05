@@ -1,4 +1,4 @@
-![](https://i.imgur.com/RlxWJpo.png)
+![](https://i.imgur.com/cpjIxhl.png)
 
 # REQUISITOS MÍNIMOS:
 * Sistema operacional Centos 7 Minimal 
@@ -9,7 +9,7 @@
 
 * 8 núcleos de CPU 
 
-* conexão a internet (pode ser usado com ip privado nateado, nesse caso a função de honeypot não funciona corretamente, o certo é usar um ip público)
+* conexão a internet (pode ser usado com ip privado nateado, nesse caso a função de honeypot não funciona corretamente, o certo é usar um ip público, de preferencia a IPV6)
 
 # INSTALAÇÃO:
 
@@ -122,13 +122,13 @@ Vamos baixar o Agner Security e configurá-lo
 
 `cd AgnerSecurity`
 
-`mv agner_security_1.0.zip /var/www/html/`
+`mv agner_security_2.0.zip /var/www/html/`
 
 `cd /var/www/html/`
 
-`unzip agner_security_1.0.zip`
+`unzip agner_security_2.0.zip`
 
-`rm -rf agner_security_1.0.zip`
+`rm -rf agner_security_2.0.zip`
 
 vamos modificar alguns arquivos:
 
