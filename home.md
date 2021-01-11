@@ -9,6 +9,8 @@
 
 * 8 núcleos de CPU 
 
+* Versão Mysql 5.7.30 ou inferior
+
 * conexão a internet (pode ser usado com ip privado nateado, nesse caso a função de honeypot não funciona corretamente, o certo é usar um ip público, de preferencia a IPV6)
 
 # INSTALAÇÃO:
