@@ -126,7 +126,7 @@ Vamos baixar o Agner Security e configurá-lo
 
 `cd src`
 
-`mv * /var/www/html/`
+`mv -R * /var/www/html/`
 
 `cd /var/www/html/`
 
