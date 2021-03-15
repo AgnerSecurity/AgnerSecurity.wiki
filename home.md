@@ -124,7 +124,9 @@ Vamos baixar o Agner Security e configurá-lo
 
 `cd AgnerSecurity`
 
-`mv agner_security_2.0.zip /var/www/html/`
+`cd src`
+
+`mv * /var/www/html/`
 
 `cd /var/www/html/`
 
